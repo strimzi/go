@@ -1,6 +1,8 @@
 # Strimzi Go APIs
 
-_Note: This is not part of the Strimzi CNCF project!_
+> [!WARNING]
+> Starting with version `0.13.0`, the Strimzi Go API moves from `github.com/scholzj/strimzi-go` to `github.com/strimzi/go` and is now part of the [Strimzi project](https://strimzi.io).
+> When upgrading, update your `go.mod` and Go imports to use the new module path.
 
 This project contains [Strimzi](https://strimzi.io) APIs for integrating with Strimzi from Go programming language.
 It lets you manage the Strimzi resources using the Kubernetes Go Client.

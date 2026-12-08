@@ -21,8 +21,8 @@ package v1
 import (
 	http "net/http"
 
-	kafkastrimziiov1 "github.com/scholzj/strimzi-go/pkg/apis/kafka.strimzi.io/v1"
-	scheme "github.com/scholzj/strimzi-go/pkg/client/clientset/versioned/scheme"
+	kafkastrimziiov1 "github.com/strimzi/go/pkg/apis/kafka.strimzi.io/v1"
+	scheme "github.com/strimzi/go/pkg/client/clientset/versioned/scheme"
 	rest "k8s.io/client-go/rest"
 )
 

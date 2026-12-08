@@ -1,4 +1,4 @@
-package cz.scholz.strimzi.golang.generator;
+package io.strimzi.go.generator;
 
 import com.fasterxml.jackson.annotation.JsonSubTypes;
 

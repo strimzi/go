@@ -21,8 +21,8 @@ package v1
 import (
 	http "net/http"
 
-	corestrimziiov1 "github.com/scholzj/strimzi-go/pkg/apis/core.strimzi.io/v1"
-	scheme "github.com/scholzj/strimzi-go/pkg/client/clientset/versioned/scheme"
+	corestrimziiov1 "github.com/strimzi/go/pkg/apis/core.strimzi.io/v1"
+	scheme "github.com/strimzi/go/pkg/client/clientset/versioned/scheme"
 	rest "k8s.io/client-go/rest"
 )
 
