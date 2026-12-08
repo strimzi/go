@@ -239,8 +239,8 @@ type MetadataTemplate struct {
 }
 
 type KafkaUserQuotas struct {
-	ProducerByteRate       *int32   `json:"producerByteRate,omitempty"`
-	ConsumerByteRate       *int32   `json:"consumerByteRate,omitempty"`
+	ProducerByteRate       *int64   `json:"producerByteRate,omitempty"`
+	ConsumerByteRate       *int64   `json:"consumerByteRate,omitempty"`
 	RequestPercentage      *int32   `json:"requestPercentage,omitempty"`
 	ControllerMutationRate *float64 `json:"controllerMutationRate,omitempty"`
 }
@@ -1127,6 +1127,7 @@ type KafkaAutoRebalanceMode string
 const (
 	ADD_BROKERS_KAFKAAUTOREBALANCEMODE    KafkaAutoRebalanceMode = "add-brokers"
 	REMOVE_BROKERS_KAFKAAUTOREBALANCEMODE KafkaAutoRebalanceMode = "remove-brokers"
+	IMBALANCE_KAFKAAUTOREBALANCEMODE      KafkaAutoRebalanceMode = "imbalance"
 )
 
 type KafkaAutoRebalanceState string
@@ -1135,6 +1136,7 @@ const (
 	IDLE_KAFKAAUTOREBALANCESTATE                 KafkaAutoRebalanceState = "Idle"
 	REBALANCEONSCALEDOWN_KAFKAAUTOREBALANCESTATE KafkaAutoRebalanceState = "RebalanceOnScaleDown"
 	REBALANCEONSCALEUP_KAFKAAUTOREBALANCESTATE   KafkaAutoRebalanceState = "RebalanceOnScaleUp"
+	REBALANCEONIMBALANCE_KAFKAAUTOREBALANCESTATE KafkaAutoRebalanceState = "RebalanceOnImbalance"
 )
 
 type UsedNodePoolStatus struct {
@@ -1160,7 +1162,36 @@ type KafkaSpec struct {
 	ClientsCa              *CertificateAuthority `json:"clientsCa,omitempty"`
 	CruiseControl          *CruiseControlSpec    `json:"cruiseControl,omitempty"`
 	KafkaExporter          *KafkaExporterSpec    `json:"kafkaExporter,omitempty"`
+	ExtraMetrics           *ExtraMetricsSpec     `json:"extraMetrics,omitempty"`
 	MaintenanceTimeWindows []string              `json:"maintenanceTimeWindows,omitempty"`
+}
+
+type ExtraMetricsSpec struct {
+	Image                string                          `json:"image,omitempty"`
+	GroupRegex           string                          `json:"groupRegex,omitempty"`
+	GroupExcludeRegex    string                          `json:"groupExcludeRegex,omitempty"`
+	TopicRegex           string                          `json:"topicRegex,omitempty"`
+	TopicExcludeRegex    string                          `json:"topicExcludeRegex,omitempty"`
+	CollectionIntervalMs *int64                          `json:"collectionIntervalMs,omitempty"`
+	PrometheusEndpoint   *ExtraMetricsPrometheusEndpoint `json:"prometheusEndpoint,omitempty"`
+	Config               MapStringObject                 `json:"config,omitempty"`
+	Logging              *Logging                        `json:"logging,omitempty"`
+	JvmOptions           *JvmOptions                     `json:"jvmOptions,omitempty"`
+	Resources            *corev1.ResourceRequirements    `json:"resources,omitempty"`
+	LivenessProbe        *StrimziProbe                   `json:"livenessProbe,omitempty"`
+	ReadinessProbe       *StrimziProbe                   `json:"readinessProbe,omitempty"`
+	Template             *ExtraMetricsTemplate           `json:"template,omitempty"`
+}
+
+type ExtraMetricsTemplate struct {
+	Deployment          *DeploymentTemplate          `json:"deployment,omitempty"`
+	Pod                 *PodTemplate                 `json:"pod,omitempty"`
+	Container           *ContainerTemplate           `json:"container,omitempty"`
+	ServiceAccount      *ResourceTemplate            `json:"serviceAccount,omitempty"`
+	PodDisruptionBudget *PodDisruptionBudgetTemplate `json:"podDisruptionBudget,omitempty"`
+}
+
+type ExtraMetricsPrometheusEndpoint struct {
 }
 
 type KafkaExporterSpec struct {
@@ -1246,6 +1277,7 @@ type CertificateAuthority struct {
 	GenerateSecretOwnerReference bool                        `json:"generateSecretOwnerReference,omitempty"`
 	ValidityDays                 int32                       `json:"validityDays,omitempty"`
 	RenewalDays                  int32                       `json:"renewalDays,omitempty"`
+	KeySize                      int32                       `json:"keySize,omitempty"`
 	CertificateExpirationPolicy  CertificateExpirationPolicy `json:"certificateExpirationPolicy,omitempty"`
 	CertManager                  *CertManager                `json:"certManager,omitempty"`
 }
