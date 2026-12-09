@@ -1,4 +1,4 @@
-package cz.scholz.strimzi.golang.generator;
+package io.strimzi.go.generator;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
 import io.fabric8.kubernetes.api.model.Quantity;
@@ -39,8 +39,7 @@ public class CodeGenerator {
             "networkingv1", "networkingv1 \"k8s.io/api/networking/v1\"",
             "metav1", "metav1 \"k8s.io/apimachinery/pkg/apis/meta/v1\"",
             "gatewayapiv1", "gatewayapiv1 \"sigs.k8s.io/gateway-api/apis/v1\"",
-            "kafkav1beta2", "kafkav1beta2 \"github.com/scholzj/strimzi-go/pkg/apis/kafka.strimzi.io/v1beta2\"",
-            "kafkav1", "kafkav1 \"github.com/scholzj/strimzi-go/pkg/apis/kafka.strimzi.io/v1\""
+            "kafkav1", "kafkav1 \"github.com/strimzi/go/pkg/apis/kafka.strimzi.io/v1\""
     );
 
     private final List<Class<?>> crds;

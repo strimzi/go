@@ -5,9 +5,9 @@ import (
 	"path/filepath"
 	"testing"
 
-	corev1 "github.com/scholzj/strimzi-go/pkg/apis/core.strimzi.io/v1"
-	kafkav1 "github.com/scholzj/strimzi-go/pkg/apis/kafka.strimzi.io/v1"
 	"github.com/stretchr/testify/assert"
+	corev1 "github.com/strimzi/go/pkg/apis/core.strimzi.io/v1"
+	kafkav1 "github.com/strimzi/go/pkg/apis/kafka.strimzi.io/v1"
 	"sigs.k8s.io/yaml"
 )
 

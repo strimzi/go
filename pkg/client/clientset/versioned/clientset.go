@@ -22,8 +22,8 @@ import (
 	fmt "fmt"
 	http "net/http"
 
-	corev1 "github.com/scholzj/strimzi-go/pkg/client/clientset/versioned/typed/core.strimzi.io/v1"
-	kafkav1 "github.com/scholzj/strimzi-go/pkg/client/clientset/versioned/typed/kafka.strimzi.io/v1"
+	corev1 "github.com/strimzi/go/pkg/client/clientset/versioned/typed/core.strimzi.io/v1"
+	kafkav1 "github.com/strimzi/go/pkg/client/clientset/versioned/typed/kafka.strimzi.io/v1"
 	discovery "k8s.io/client-go/discovery"
 	rest "k8s.io/client-go/rest"
 	flowcontrol "k8s.io/client-go/util/flowcontrol"

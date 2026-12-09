@@ -19,7 +19,7 @@ limitations under the License.
 package v1
 
 import (
-	kafkastrimziiov1 "github.com/scholzj/strimzi-go/pkg/apis/kafka.strimzi.io/v1"
+	kafkastrimziiov1 "github.com/strimzi/go/pkg/apis/kafka.strimzi.io/v1"
 	labels "k8s.io/apimachinery/pkg/labels"
 	listers "k8s.io/client-go/listers"
 	cache "k8s.io/client-go/tools/cache"

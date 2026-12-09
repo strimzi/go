@@ -1,4 +1,4 @@
-package cz.scholz.strimzi.golang.generator;
+package io.strimzi.go.generator;
 
 import io.strimzi.api.kafka.model.bridge.KafkaBridge;
 import io.strimzi.api.kafka.model.connect.KafkaConnect;

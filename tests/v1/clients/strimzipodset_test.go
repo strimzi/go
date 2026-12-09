@@ -8,9 +8,9 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	corev1 "github.com/scholzj/strimzi-go/pkg/apis/core.strimzi.io/v1"
-	kafkav1 "github.com/scholzj/strimzi-go/pkg/apis/kafka.strimzi.io/v1"
-	strimziinformer "github.com/scholzj/strimzi-go/pkg/client/informers/externalversions"
+	corev1 "github.com/strimzi/go/pkg/apis/core.strimzi.io/v1"
+	kafkav1 "github.com/strimzi/go/pkg/apis/kafka.strimzi.io/v1"
+	strimziinformer "github.com/strimzi/go/pkg/client/informers/externalversions"
 	metav1 "k8s.io/apimachinery/pkg/apis/meta/v1"
 	"k8s.io/client-go/tools/cache"
 )

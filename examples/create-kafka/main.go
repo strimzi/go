@@ -7,8 +7,8 @@ import (
 	"path/filepath"
 	"time"
 
-	kafkav1 "github.com/scholzj/strimzi-go/pkg/apis/kafka.strimzi.io/v1"
-	strimziclient "github.com/scholzj/strimzi-go/pkg/client/clientset/versioned"
+	kafkav1 "github.com/strimzi/go/pkg/apis/kafka.strimzi.io/v1"
+	strimziclient "github.com/strimzi/go/pkg/client/clientset/versioned"
 	metav1 "k8s.io/apimachinery/pkg/apis/meta/v1"
 	"k8s.io/apimachinery/pkg/fields"
 	"k8s.io/apimachinery/pkg/watch"

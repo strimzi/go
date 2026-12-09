@@ -21,8 +21,8 @@ package externalversions
 import (
 	fmt "fmt"
 
-	v1 "github.com/scholzj/strimzi-go/pkg/apis/core.strimzi.io/v1"
-	kafkastrimziiov1 "github.com/scholzj/strimzi-go/pkg/apis/kafka.strimzi.io/v1"
+	v1 "github.com/strimzi/go/pkg/apis/core.strimzi.io/v1"
+	kafkastrimziiov1 "github.com/strimzi/go/pkg/apis/kafka.strimzi.io/v1"
 	schema "k8s.io/apimachinery/pkg/runtime/schema"
 	cache "k8s.io/client-go/tools/cache"
 )
