@@ -1,3 +1,4 @@
+// Deprecated: The Strimzi Go API moved to github.com/strimzi/go. Please use the new module path instead.
 module github.com/scholzj/strimzi-go
 
 go 1.26.0
