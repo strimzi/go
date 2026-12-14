@@ -3,28 +3,35 @@
 > [!WARNING]
 > Starting with version `0.13.0`, the Strimzi Go API moves from `github.com/scholzj/strimzi-go` to `github.com/strimzi/go` and is now part of the [Strimzi project](https://strimzi.io).
 > When upgrading, update your `go.mod` and Go imports to use the new module path.
+> 
+> The following command might help you with the migration:
+> ```
+> grep -rl 'github.com/scholzj/strimzi-go' --include='*.go' . | xargs perl -pi -e 's#github.com/scholzj/strimzi-go#github.com/strimzi/go#g'
+> go get github.com/strimzi/go@latest
+> go mod tidy
+> ```
 
 This project contains [Strimzi](https://strimzi.io) APIs for integrating with Strimzi from Go programming language.
 It lets you manage the Strimzi resources using the Kubernetes Go Client.
 
 The following table shows the supported Strimzi versions
 
-| Go API Version | Strimzi version       |
-|----------------|-----------------------|
-| `main` branch  | 0.45.0                |
-| `0.1.0`        | 0.45.0                |
-| `0.2.x`        | 0.45.0                |
-| `0.3.x`        | 0.46.0                |
-| `0.4.x`        | 0.47.x                |
-| `0.5.x`        | 0.48.x                |
-| `0.6.x`        | 0.49.x                |
-| `0.7.x`        | 0.50.x                |
-| `0.8.x`        | 0.51.x                |
-| `0.9.x`        | 1.0.x (`v1` API only) |
-| `0.10.x`       | 1.1.x (`v1` API only) |
-| `0.11.x`       | 1.2.x (`v1` API only) |
-| `0.12.x`       | 1.3.x (`v1` API only) |
-| `0.13.x`       | 1.4.x (`v1` API only) |
+| Go API Version | Strimzi version       | Go Module |
+|----------------|-----------------------|---------------------------------|
+| `main` branch  | 0.45.0                | `github.com/scholzj/strimzi-go` |
+| `0.1.0`        | 0.45.0                | `github.com/scholzj/strimzi-go` |
+| `0.2.x`        | 0.45.0                | `github.com/scholzj/strimzi-go` |
+| `0.3.x`        | 0.46.0                | `github.com/scholzj/strimzi-go` |
+| `0.4.x`        | 0.47.x                | `github.com/scholzj/strimzi-go` |
+| `0.5.x`        | 0.48.x                | `github.com/scholzj/strimzi-go` |
+| `0.6.x`        | 0.49.x                | `github.com/scholzj/strimzi-go` |
+| `0.7.x`        | 0.50.x                | `github.com/scholzj/strimzi-go` |
+| `0.8.x`        | 0.51.x                | `github.com/scholzj/strimzi-go` |
+| `0.9.x`        | 1.0.x (`v1` API only) | `github.com/scholzj/strimzi-go` |
+| `0.10.x`       | 1.1.x (`v1` API only) | `github.com/scholzj/strimzi-go` |
+| `0.11.x`       | 1.2.x (`v1` API only) | `github.com/scholzj/strimzi-go` |
+| `0.12.x`       | 1.3.x (`v1` API only) | `github.com/scholzj/strimzi-go` |
+| `0.13.x`       | 1.4.x (`v1` API only) | `github.com/strimzi/go` |
 
 ## Examples
 
