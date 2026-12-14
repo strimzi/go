@@ -6,7 +6,7 @@ import (
 	"log"
 	"path/filepath"
 
-	strimziclient "github.com/scholzj/strimzi-go/pkg/client/clientset/versioned"
+	strimziclient "github.com/strimzi/go/pkg/client/clientset/versioned"
 	metav1 "k8s.io/apimachinery/pkg/apis/meta/v1"
 	"k8s.io/client-go/tools/clientcmd"
 	"k8s.io/client-go/util/homedir"

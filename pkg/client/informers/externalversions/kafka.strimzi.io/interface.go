@@ -19,8 +19,8 @@ limitations under the License.
 package kafka
 
 import (
-	internalinterfaces "github.com/scholzj/strimzi-go/pkg/client/informers/externalversions/internalinterfaces"
-	v1 "github.com/scholzj/strimzi-go/pkg/client/informers/externalversions/kafka.strimzi.io/v1"
+	internalinterfaces "github.com/strimzi/go/pkg/client/informers/externalversions/internalinterfaces"
+	v1 "github.com/strimzi/go/pkg/client/informers/externalversions/kafka.strimzi.io/v1"
 )
 
 // Interface provides access to each of this group's versions.

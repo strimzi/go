@@ -4,7 +4,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	strimzi "github.com/scholzj/strimzi-go/pkg/client/clientset/versioned"
+	strimzi "github.com/strimzi/go/pkg/client/clientset/versioned"
 	"k8s.io/client-go/tools/clientcmd"
 	"k8s.io/client-go/util/homedir"
 )

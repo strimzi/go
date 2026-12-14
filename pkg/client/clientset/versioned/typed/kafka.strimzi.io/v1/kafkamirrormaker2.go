@@ -21,8 +21,8 @@ package v1
 import (
 	context "context"
 
-	kafkastrimziiov1 "github.com/scholzj/strimzi-go/pkg/apis/kafka.strimzi.io/v1"
-	scheme "github.com/scholzj/strimzi-go/pkg/client/clientset/versioned/scheme"
+	kafkastrimziiov1 "github.com/strimzi/go/pkg/apis/kafka.strimzi.io/v1"
+	scheme "github.com/strimzi/go/pkg/client/clientset/versioned/scheme"
 	metav1 "k8s.io/apimachinery/pkg/apis/meta/v1"
 	types "k8s.io/apimachinery/pkg/types"
 	watch "k8s.io/apimachinery/pkg/watch"

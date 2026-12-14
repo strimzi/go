@@ -19,8 +19,8 @@ limitations under the License.
 package fake
 
 import (
-	corev1 "github.com/scholzj/strimzi-go/pkg/apis/core.strimzi.io/v1"
-	kafkav1 "github.com/scholzj/strimzi-go/pkg/apis/kafka.strimzi.io/v1"
+	corev1 "github.com/strimzi/go/pkg/apis/core.strimzi.io/v1"
+	kafkav1 "github.com/strimzi/go/pkg/apis/kafka.strimzi.io/v1"
 	v1 "k8s.io/apimachinery/pkg/apis/meta/v1"
 	runtime "k8s.io/apimachinery/pkg/runtime"
 	schema "k8s.io/apimachinery/pkg/runtime/schema"

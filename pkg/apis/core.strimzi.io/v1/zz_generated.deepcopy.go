@@ -22,7 +22,7 @@ limitations under the License.
 package v1
 
 import (
-	kafkastrimziiov1 "github.com/scholzj/strimzi-go/pkg/apis/kafka.strimzi.io/v1"
+	kafkastrimziiov1 "github.com/strimzi/go/pkg/apis/kafka.strimzi.io/v1"
 	metav1 "k8s.io/apimachinery/pkg/apis/meta/v1"
 	runtime "k8s.io/apimachinery/pkg/runtime"
 )

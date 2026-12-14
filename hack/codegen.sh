@@ -32,7 +32,7 @@ echo "Generating client code..."
 
 kube::codegen::gen_client \
   ./pkg/apis \
-  --output-pkg github.com/scholzj/strimzi-go/pkg/client \
+  --output-pkg github.com/strimzi/go/pkg/client \
   --output-dir ./pkg/client \
   --boilerplate hack/boilerplate.go.txt \
   --with-watch

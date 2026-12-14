@@ -19,11 +19,11 @@ limitations under the License.
 package fake
 
 import (
-	clientset "github.com/scholzj/strimzi-go/pkg/client/clientset/versioned"
-	corev1 "github.com/scholzj/strimzi-go/pkg/client/clientset/versioned/typed/core.strimzi.io/v1"
-	fakecorev1 "github.com/scholzj/strimzi-go/pkg/client/clientset/versioned/typed/core.strimzi.io/v1/fake"
-	kafkav1 "github.com/scholzj/strimzi-go/pkg/client/clientset/versioned/typed/kafka.strimzi.io/v1"
-	fakekafkav1 "github.com/scholzj/strimzi-go/pkg/client/clientset/versioned/typed/kafka.strimzi.io/v1/fake"
+	clientset "github.com/strimzi/go/pkg/client/clientset/versioned"
+	corev1 "github.com/strimzi/go/pkg/client/clientset/versioned/typed/core.strimzi.io/v1"
+	fakecorev1 "github.com/strimzi/go/pkg/client/clientset/versioned/typed/core.strimzi.io/v1/fake"
+	kafkav1 "github.com/strimzi/go/pkg/client/clientset/versioned/typed/kafka.strimzi.io/v1"
+	fakekafkav1 "github.com/strimzi/go/pkg/client/clientset/versioned/typed/kafka.strimzi.io/v1/fake"
 	metav1 "k8s.io/apimachinery/pkg/apis/meta/v1"
 	"k8s.io/apimachinery/pkg/runtime"
 	"k8s.io/apimachinery/pkg/watch"
